@@ -1,6 +1,6 @@
-🚚 Operations & Delivery Dashboard | Power BI
+Operations & Delivery Dashboard | Power BI
 
-## 📌 Project Overview
+##Project Overview
 
 The **Operations & Delivery Dashboard** is an interactive Power BI project designed to monitor delivery performance and service quality. The dashboard helps businesses analyze delivery efficiency, customer satisfaction, and operational performance through key performance indicators (KPIs) and interactive visualizations.
 
@@ -8,7 +8,7 @@ This project demonstrates skills in **Power BI**, **DAX**, **Data Modeling**, **
 
 ---
 
-## 🎯 Objectives
+##Objectives
 
 - Monitor delivery performance.
 - Measure customer satisfaction through ratings.
@@ -19,7 +19,7 @@ This project demonstrates skills in **Power BI**, **DAX**, **Data Modeling**, **
 
 ---
 
-## 🛠 Tools & Technologies
+##Tools & Technologies
 
 - Microsoft Power BI
 - Microsoft Excel
@@ -29,7 +29,7 @@ This project demonstrates skills in **Power BI**, **DAX**, **Data Modeling**, **
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+##Key Performance Indicators (KPIs)
 
 - Average Delivery Time
 - Average Customer Rating
@@ -40,7 +40,7 @@ This project demonstrates skills in **Power BI**, **DAX**, **Data Modeling**, **
 
 ---
 
-## 📈 Dashboard Visuals
+##Dashboard Visuals
 
 ### KPI Cards
 - Average Delivery Time
@@ -61,7 +61,7 @@ This project demonstrates skills in **Power BI**, **DAX**, **Data Modeling**, **
 
 ---
 
-## 📐 DAX Measures
+##DAX Measures
 
 ### Total Orders
 
@@ -100,7 +100,7 @@ DIVIDE([On Time Orders], [Total Orders])
 
 ---
 
-## 📋 Project Workflow
+##Project Workflow
 
 1. Import Excel dataset into Power BI.
 2. Clean and transform data using Power Query.
@@ -112,7 +112,7 @@ DIVIDE([On Time Orders], [Total Orders])
 
 ---
 
-## 💡 Business Insights
+##Business Insights
 
 - Identify areas with the highest order volume.
 - Measure delivery efficiency using average delivery time.
@@ -122,7 +122,7 @@ DIVIDE([On Time Orders], [Total Orders])
 
 ---
 
-## 📷 Dashboard Preview
+##Dashboard Preview
 
 > Add your dashboard screenshot here.
 
@@ -134,7 +134,7 @@ images/Operations_Dashboard.png
 
 ---
 
-## 📁 Project Structure
+##Project Structure
 
 ```
 Operations-Delivery-Dashboard/
@@ -153,7 +153,7 @@ Operations-Delivery-Dashboard/
 
 ---
 
-## 🚀 Skills Demonstrated
+##Skills Demonstrated
 
 - Power BI Dashboard Development
 - Data Cleaning using Power Query
@@ -166,7 +166,7 @@ Operations-Delivery-Dashboard/
 
 ---
 
-## 📚 Learning Outcomes
+##Learning Outcomes
 
 Through this project, I gained hands-on experience in:
 
@@ -178,7 +178,7 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 👨‍💻 Author
+##Author
 
 **Rogith Kumar**
 
